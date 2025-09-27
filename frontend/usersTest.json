@@ -1,0 +1,15 @@
+[
+    {
+      "name": "Sophia Turner",
+      "email": "sophia.turner@example.com",
+      "password": "SophieStrong789!",
+      "role": "student"
+    },
+    {
+      "name": "Dr. Henry Wells",
+      "email": "henry.wells@example.com",
+      "password": "WellsProf321!",
+      "role": "professor"
+    }
+]  
+  
